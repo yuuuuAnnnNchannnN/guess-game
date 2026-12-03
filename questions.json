@@ -1,0 +1,82 @@
+[
+    {
+        "answer": "香蕉",
+        "category": "水果",
+        "difficulty": 1,
+        "forbidden": [
+            "水果",
+            "黃色",
+            "猴子"
+        ]
+    },
+    {
+        "answer": "蘋果",
+        "category": "水果",
+        "difficulty": 1,
+        "forbidden": [
+            "水果",
+            "紅色",
+            "牛頓"
+        ]
+    },
+    {
+        "answer": "西瓜",
+        "category": "水果",
+        "difficulty": 1,
+        "forbidden": [
+            "水果",
+            "綠色",
+            "夏天"
+        ]
+    },
+    {
+        "answer": "鋼琴",
+        "category": "樂器",
+        "difficulty": 1,
+        "forbidden": [
+            "音樂",
+            "琴鍵",
+            "演奏"
+        ]
+    },
+    {
+        "answer": "籃球",
+        "category": "運動",
+        "difficulty": 1,
+        "forbidden": [
+            "球",
+            "投籃",
+            "NBA"
+        ]
+    },
+    {
+        "answer": "電腦",
+        "category": "科技",
+        "difficulty": 1,
+        "forbidden": [
+            "鍵盤",
+            "滑鼠",
+            "螢幕"
+        ]
+    },
+    {
+        "answer": "飛機",
+        "category": "交通工具",
+        "difficulty": 1,
+        "forbidden": [
+            "天空",
+            "機場",
+            "飛行"
+        ]
+    },
+    {
+        "answer": "手機",
+        "category": "科技",
+        "difficulty": 1,
+        "forbidden": [
+            "電話",
+            "螢幕",
+            "通訊"
+        ]
+    }
+]
